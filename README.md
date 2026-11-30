@@ -2,6 +2,7 @@
 华擎Z390 极限玩家4 黑苹果EFI文件(OC版)    
 Asrock Z390 Extreme4 OpenCore EFI files    
 BIOS Version: 4.30     
+OpenCore Version: 1.0.8     
 
 ## Clover Version (Clover版本)
 https://github.com/teslia/hackintosh-clover-efi-for-asrock-z390-extreme4
@@ -9,7 +10,7 @@ https://github.com/teslia/hackintosh-clover-efi-for-asrock-z390-extreme4
 ## 已测试OSX版本 Tested OSX    
 
 ### Ventura (Master branch)
-13～13.4
+13～13.7.8
 ##### Monterey（Monterey branch）
 12.6   
 12.5   
@@ -49,6 +50,9 @@ Please use **OpenCore Configurator** to generate new SN.
 - [x] 睡眠和唤醒
 - [x] NVRAM
 - [x] 随航(Sidecar)
+- [x] OpenCanopy 图形引导界面（GoldenGate） / OpenCanopy GUI boot picker
+- [x] NVMe 电源管理（NVMeFix） / NVMe power management (NVMeFix)
+- [x] Windows 双系统引导与 SMBIOS 隔离 / Windows dual-boot SMBIOS isolation
 
 *1: 已移除 CPUFriend / CPUFriendDataProvider，改用 SSDT-PLUG（plugin-type=1）启用原生 XCPM 变频；iMac19,1 与 i9-9900K 原生匹配，无需额外的电源管理数据。  
 *1: CPUFriend / CPUFriendDataProvider were removed; native XCPM is used via SSDT-PLUG (plugin-type=1). iMac19,1 natively matches the i9-9900K, so no extra power-management data is needed.  
