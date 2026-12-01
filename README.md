@@ -51,7 +51,6 @@ Please use **OpenCore Configurator** to generate new SN.
 - [x] NVRAM
 - [x] 随航(Sidecar)
 - [x] OpenCanopy 图形引导界面（GoldenGate） / OpenCanopy GUI boot picker
-- [x] NVMe 电源管理（NVMeFix） / NVMe power management (NVMeFix)
 - [x] Windows 双系统引导与 SMBIOS 隔离 / Windows dual-boot SMBIOS isolation
 
 *1: 已移除 CPUFriend / CPUFriendDataProvider，改用 SSDT-PLUG（plugin-type=1）启用原生 XCPM 变频；iMac19,1 与 i9-9900K 原生匹配，无需额外的电源管理数据。  
